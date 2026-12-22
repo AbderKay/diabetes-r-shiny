@@ -1,0 +1,217 @@
+"modele","mtry","min_n",".metric",".estimator","mean","n","std_err",".config","trees","tree_depth","learn_rate"
+"Random Forest (tuned)",1,5,"accuracy","binary",0.760549113687858,5,0.0146136909199903,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,5,"brier_class","binary",0.171884233028723,5,0.00696226649856502,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,5,"pr_auc","binary",0.67681546128489,5,0.0327831174175782,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,5,"roc_auc","binary",0.801528101528102,5,0.0177340581001168,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,5,"sensitivity","binary",0.575757575757576,5,0.017967309247967,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,5,"specificity","binary",0.866666666666667,5,0.0165180752906732,"pre0_mod01_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"accuracy","binary",0.754045048647208,5,0.0114687903648445,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"brier_class","binary",0.170790681064711,5,0.00593556450399046,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"pr_auc","binary",0.690036611189877,5,0.0317413083735733,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"roc_auc","binary",0.805624190624191,5,0.0155615143633883,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"sensitivity","binary",0.553535353535354,5,0.0101413336549585,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,16,"specificity","binary",0.869230769230769,5,0.0200262812202735,"pre0_mod02_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"accuracy","binary",0.760589097694256,5,0.00834176431889229,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"brier_class","binary",0.171540218753485,5,0.00527294642041988,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"pr_auc","binary",0.690677987987754,5,0.0295905312380071,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"roc_auc","binary",0.806152551152551,5,0.0140145235795164,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"sensitivity","binary",0.558181818181818,5,0.0135729915412047,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,28,"specificity","binary",0.876923076923077,5,0.0192734568953499,"pre0_mod03_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"accuracy","binary",0.767079834732774,5,0.00769934123933316,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"brier_class","binary",0.171993903849339,5,0.00491516417031179,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"pr_auc","binary",0.693026173767308,5,0.0281279535262101,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"roc_auc","binary",0.808659673659674,5,0.0139879143312638,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"sensitivity","binary",0.562626262626263,5,0.0140763293023393,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",1,40,"specificity","binary",0.884615384615385,5,0.0176718573744746,"pre0_mod04_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"accuracy","binary",0.74916699986672,5,0.0142548574974842,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"brier_class","binary",0.170143839654332,5,0.00737849803729444,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"pr_auc","binary",0.697343531345489,5,0.0313323998706594,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"roc_auc","binary",0.80499740999741,5,0.015145256955163,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"sensitivity","binary",0.584747474747475,5,0.0154717010478139,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,5,"specificity","binary",0.843589743589744,5,0.0148408165420388,"pre0_mod05_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"accuracy","binary",0.765440490470478,5,0.0140781561069642,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"brier_class","binary",0.167361084463191,5,0.00629857619875081,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"pr_auc","binary",0.710736317408845,5,0.0305148958167678,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"roc_auc","binary",0.809189329189329,5,0.0137948857898845,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"sensitivity","binary",0.589292929292929,5,0.00498543946636488,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,16,"specificity","binary",0.866666666666667,5,0.0205128205128205,"pre0_mod06_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"accuracy","binary",0.758936425429828,5,0.0112011054664375,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"brier_class","binary",0.166349660977996,5,0.00566308614193546,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"pr_auc","binary",0.716155930268014,5,0.0275228721304684,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"roc_auc","binary",0.812628852628853,5,0.0132941318507568,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"sensitivity","binary",0.58040404040404,5,0.0124517229141293,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,28,"specificity","binary",0.861538461538462,5,0.0191879865988407,"pre0_mod07_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"accuracy","binary",0.757297081167533,5,0.0106017534109813,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"brier_class","binary",0.166380320675452,5,0.00539436490483149,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"pr_auc","binary",0.716991818140054,5,0.026976965264577,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"roc_auc","binary",0.813355348355348,5,0.0126262559188183,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"sensitivity","binary",0.566969696969697,5,0.0111152425744116,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",2,40,"specificity","binary",0.866666666666667,5,0.0216814545195997,"pre0_mod08_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"accuracy","binary",0.745914967346395,5,0.0135158427833554,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"brier_class","binary",0.171768989464656,5,0.0073816377425675,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"pr_auc","binary",0.701031703469603,5,0.0268265863609106,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"roc_auc","binary",0.798907018907019,5,0.015067279463161,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"sensitivity","binary",0.571515151515152,5,0.012122895506002,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,5,"specificity","binary",0.846153846153846,5,0.0176718573744746,"pre0_mod09_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"accuracy","binary",0.752405704384913,5,0.0131929314600718,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"brier_class","binary",0.168290654306062,5,0.00622044926505671,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"pr_auc","binary",0.713210128692949,5,0.0252856493419328,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"roc_auc","binary",0.806346801346801,5,0.0129193707013978,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"sensitivity","binary",0.58040404040404,5,0.0159314417310241,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,16,"specificity","binary",0.851282051282051,5,0.0209096236285899,"pre0_mod10_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"accuracy","binary",0.75567106490737,5,0.0139762008529926,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"brier_class","binary",0.166621696797448,5,0.00574902736180847,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"pr_auc","binary",0.720436622610064,5,0.0252616861373707,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"roc_auc","binary",0.81017094017094,5,0.0120148567539659,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"sensitivity","binary",0.58040404040404,5,0.0124517229141293,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,28,"specificity","binary",0.856410256410256,5,0.0223533279155932,"pre0_mod11_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"accuracy","binary",0.765427162468346,5,0.0146040484859038,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"brier_class","binary",0.166125012891886,5,0.0056521625712249,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"pr_auc","binary",0.72312879674128,5,0.0260010747279172,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"roc_auc","binary",0.811222481222481,5,0.0122252619002542,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"sensitivity","binary",0.584848484848485,5,0.0147765038770988,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",4,40,"specificity","binary",0.869230769230769,5,0.0204325351929605,"pre0_mod12_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"accuracy","binary",0.752432360389178,5,0.0108402631650313,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"brier_class","binary",0.174183167434404,5,0.00768086982127689,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"pr_auc","binary",0.701281802553345,5,0.0262359058446789,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"roc_auc","binary",0.793218078218078,5,0.0167210775321318,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"sensitivity","binary",0.589393939393939,5,0.0102289872611983,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,5,"specificity","binary",0.846153846153846,5,0.0146176336551171,"pre0_mod13_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"accuracy","binary",0.75567106490737,5,0.0163719954323474,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"brier_class","binary",0.170736684128636,5,0.00678652900235439,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"pr_auc","binary",0.708981053646266,5,0.0268347329190415,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"roc_auc","binary",0.800603470603471,5,0.0146523233841718,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"sensitivity","binary",0.580505050505051,5,0.0116835987148961,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,16,"specificity","binary",0.856410256410256,5,0.0257689118490279,"pre0_mod14_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"accuracy","binary",0.760522457683593,5,0.017229833715868,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"brier_class","binary",0.168314170607462,5,0.00641402795281998,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"pr_auc","binary",0.715613884831405,5,0.0263930531135209,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"roc_auc","binary",0.805642320642321,5,0.0135243830230038,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"sensitivity","binary",0.58030303030303,5,0.0150077353112158,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,28,"specificity","binary",0.864102564102564,5,0.0231480385708561,"pre0_mod15_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"accuracy","binary",0.757270425163268,5,0.0155540925557496,"pre0_mod16_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"brier_class","binary",0.167120802724711,5,0.00619363424860959,"pre0_mod16_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"pr_auc","binary",0.721160534356944,5,0.0276671972662971,"pre0_mod16_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"roc_auc","binary",0.809241129241129,5,0.0131878074267012,"pre0_mod16_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"sensitivity","binary",0.571414141414141,5,0.0129352101358677,"pre0_mod16_post0",NA,NA,NA
+"Random Forest (tuned)",6,40,"specificity","binary",0.864102564102564,5,0.0231480385708561,"pre0_mod16_post0",NA,NA,NA
+"XGBoost (tuned)",NA,12,"accuracy","binary",0.760602425696388,5,0.0086423024762837,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,12,"brier_class","binary",0.168949614030544,5,0.00591644135872331,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,12,"pr_auc","binary",0.712294083626748,5,0.0309326328883447,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,12,"roc_auc","binary",0.807652162652163,5,0.0165567004943554,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,12,"sensitivity","binary",0.558282828282828,5,0.028439142354785,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,12,"specificity","binary",0.876923076923077,5,0.0251883111594724,"pre0_mod01_post0",50,2,0.0670371881176536
+"XGBoost (tuned)",NA,18,"accuracy","binary",0.75411168865787,5,0.00801190319529712,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,18,"brier_class","binary",0.172264757884276,5,0.00495607980655045,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,18,"pr_auc","binary",0.715754281415819,5,0.0321840207198309,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,18,"roc_auc","binary",0.808314555814556,5,0.0171943719648466,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,18,"sensitivity","binary",0.518282828282828,5,0.0377662976128736,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,18,"specificity","binary",0.88974358974359,5,0.0209096236285899,"pre0_mod02_post0",73,6,0.0225232770498738
+"XGBoost (tuned)",NA,27,"accuracy","binary",0.744302279088365,5,0.00979807603132429,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,27,"brier_class","binary",0.178289467675584,5,0.00387095965151141,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,27,"pr_auc","binary",0.684723341048061,5,0.0281983063536776,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,27,"roc_auc","binary",0.793919321419321,5,0.0138402949270429,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,27,"sensitivity","binary",0.509090909090909,5,0.0398599732514379,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,27,"specificity","binary",0.879487179487179,5,0.0231480385708561,"pre0_mod03_post0",97,2,0.0181090111795782
+"XGBoost (tuned)",NA,15,"accuracy","binary",0.635185925629748,5,0.00103958416633347,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,15,"brier_class","binary",0.202408270767766,5,0.00211826678182495,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,15,"pr_auc","binary",0.72156472095565,5,0.021172933251863,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,15,"roc_auc","binary",0.788332685832686,5,0.0181563958199145,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,15,"sensitivity","binary",0,5,0,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,15,"specificity","binary",1,5,0,"pre0_mod04_post0",121,3,0.00316227766016838
+"XGBoost (tuned)",NA,2,"accuracy","binary",0.758909769425563,5,0.0127382933825006,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,2,"brier_class","binary",0.169644298549923,5,0.00667654729975437,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,2,"pr_auc","binary",0.709512763785632,5,0.0319860694166291,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,2,"roc_auc","binary",0.804755244755245,5,0.0164131150360549,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,2,"sensitivity","binary",0.553535353535354,5,0.012338126452204,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,2,"specificity","binary",0.876923076923077,5,0.0201081886427668,"pre0_mod05_post0",144,4,0.0145598833231919
+"XGBoost (tuned)",NA,25,"accuracy","binary",0.744342263094762,5,0.0179674321700605,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,25,"brier_class","binary",0.174619206241328,5,0.00655442517560887,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,25,"pr_auc","binary",0.69762294267119,5,0.0262629021438928,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,25,"roc_auc","binary",0.792039627039627,5,0.0141104564075586,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,25,"sensitivity","binary",0.571717171717172,5,0.0265639281997196,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,25,"specificity","binary",0.843589743589744,5,0.0320256307610174,"pre0_mod06_post0",168,4,0.160421716111532
+"XGBoost (tuned)",NA,9,"accuracy","binary",0.75244568839131,5,0.00979862896989691,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,9,"brier_class","binary",0.17806236430094,5,0.00365730234002309,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,9,"pr_auc","binary",0.706671374224815,5,0.0297382512146743,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,9,"roc_auc","binary",0.798373478373478,5,0.0134283945235471,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,9,"sensitivity","binary",0.482323232323232,5,0.0325395225613022,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,9,"specificity","binary",0.907692307692308,5,0.0142763188790513,"pre0_mod07_post0",192,1,0.0117063378161711
+"XGBoost (tuned)",NA,7,"accuracy","binary",0.70848993735839,5,0.0123109479452296,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,7,"brier_class","binary",0.20475366605371,5,0.0114768371767288,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,7,"pr_auc","binary",0.654461529611445,5,0.0330800489565995,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,7,"roc_auc","binary",0.756127946127946,5,0.019784706837314,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,7,"sensitivity","binary",0.558282828282828,5,0.0215198932508981,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,7,"specificity","binary",0.794871794871795,5,0.0225728421303321,"pre0_mod08_post0",215,5,0.128981171082613
+"XGBoost (tuned)",NA,28,"accuracy","binary",0.742676262828202,5,0.00943697847422541,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,28,"brier_class","binary",0.1786869119691,5,0.00400141609360741,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,28,"pr_auc","binary",0.686024234390988,5,0.0269186331727904,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,28,"roc_auc","binary",0.791410256410256,5,0.0144915909880587,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,28,"sensitivity","binary",0.509090909090909,5,0.0398599732514379,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,28,"specificity","binary",0.876923076923077,5,0.0248598967046991,"pre0_mod09_post0",239,5,0.00756741180992019
+"XGBoost (tuned)",NA,21,"accuracy","binary",0.755711048913768,5,0.0135518716719356,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,21,"brier_class","binary",0.170236166442489,5,0.00805762670120377,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,21,"pr_auc","binary",0.692757227079993,5,0.0344674837477674,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,21,"roc_auc","binary",0.805933048433048,5,0.0148872308987958,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,21,"sensitivity","binary",0.585151515151515,5,0.0293293051746257,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,21,"specificity","binary",0.853846153846154,5,0.0270752718999268,"pre0_mod10_post0",263,1,0.103702559086676
+"XGBoost (tuned)",NA,10,"accuracy","binary",0.750793016126883,5,0.00961783209228335,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,10,"brier_class","binary",0.171452130383152,5,0.00616674630847833,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,10,"pr_auc","binary",0.703620385473469,5,0.0297103582254752,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,10,"roc_auc","binary",0.806612276612277,5,0.0171909924971204,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,10,"sensitivity","binary",0.544646464646465,5,0.0204888725551646,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,10,"specificity","binary",0.869230769230769,5,0.0244599795235114,"pre0_mod11_post0",286,6,0.00608429869076643
+"XGBoost (tuned)",NA,3,"accuracy","binary",0.732893509262961,5,0.0173388855883659,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,3,"brier_class","binary",0.185115719438971,5,0.00993212650244593,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,3,"pr_auc","binary",0.662151998121732,5,0.0288049423406679,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,3,"roc_auc","binary",0.781770266770267,5,0.0183755919390069,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,3,"sensitivity","binary",0.598282828282828,5,0.0250168803331246,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,3,"specificity","binary",0.81025641025641,5,0.0208308677041948,"pre0_mod12_post0",310,2,0.0833782223471789
+"XGBoost (tuned)",NA,24,"accuracy","binary",0.752432360389178,5,0.0122703062906371,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,24,"brier_class","binary",0.183599850723728,5,0.00331197734976178,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,24,"pr_auc","binary",0.692744839162754,5,0.0301933649908305,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,24,"roc_auc","binary",0.784355736855737,5,0.0130187128297397,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,24,"sensitivity","binary",0.486767676767677,5,0.0307411095231253,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,24,"specificity","binary",0.905128205128205,5,0.0165180752906732,"pre0_mod13_post0",334,1,0.00489185622354184
+"XGBoost (tuned)",NA,22,"accuracy","binary",0.749180327868852,5,0.0169520765732303,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,22,"brier_class","binary",0.173724507083934,5,0.00795171193767174,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,22,"pr_auc","binary",0.688580178336075,5,0.0319268929816526,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,22,"roc_auc","binary",0.796152551152551,5,0.0156810664091036,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,22,"sensitivity","binary",0.580606060606061,5,0.0204090402914942,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,22,"specificity","binary",0.846153846153846,5,0.0300667676911758,"pre0_mod14_post0",357,6,0.0538987815308552
+"XGBoost (tuned)",NA,6,"accuracy","binary",0.75405837664934,5,0.00797788646688768,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,6,"brier_class","binary",0.176263033275805,5,0.00436064748017491,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,6,"pr_auc","binary",0.710697681197796,5,0.0344024724762605,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,6,"roc_auc","binary",0.80220473970474,5,0.0178377489480659,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,6,"sensitivity","binary",0.468787878787879,5,0.0272990893914782,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,6,"specificity","binary",0.917948717948718,5,0.0154910845815315,"pre0_mod15_post0",381,2,0.00393311678601869
+"XGBoost (tuned)",NA,30,"accuracy","binary",0.742702918832467,5,0.0162610911654249,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,30,"brier_class","binary",0.175896586292427,5,0.00710524193785094,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,30,"pr_auc","binary",0.669458002107779,5,0.0346885068033502,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,30,"roc_auc","binary",0.786990416990417,5,0.0162961897855906,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,30,"sensitivity","binary",0.576161616161616,5,0.0280757207803648,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,30,"specificity","binary",0.838461538461538,5,0.0318196760153612,"pre0_mod16_post0",405,3,0.0433353297189659
+"XGBoost (tuned)",NA,16,"accuracy","binary",0.7166600026656,5,0.0155240390051452,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,16,"brier_class","binary",0.197714438253445,5,0.0109424528535246,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,16,"pr_auc","binary",0.648584608978506,5,0.0291639284728001,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,16,"roc_auc","binary",0.752905335405335,5,0.0208531112431543,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,16,"sensitivity","binary",0.567373737373737,5,0.0352392090852416,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,16,"specificity","binary",0.802564102564102,5,0.0216814545195997,"pre0_mod17_post0",428,3,0.199526231496888
+"XGBoost (tuned)",NA,4,"accuracy","binary",0.714967346394775,5,0.0121489400127838,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,4,"brier_class","binary",0.198522170270425,5,0.0116772525157305,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,4,"pr_auc","binary",0.657541611567766,5,0.0313340062474521,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,4,"roc_auc","binary",0.768377363377363,5,0.0200890195866371,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,4,"sensitivity","binary",0.571414141414141,5,0.0108598777713965,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,4,"specificity","binary",0.797435897435897,5,0.0187547933824715,"pre0_mod18_post0",452,5,0.034842175435384
+"XGBoost (tuned)",NA,13,"accuracy","binary",0.765480474476876,5,0.011848031677622,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,13,"brier_class","binary",0.169099312445907,5,0.0070511558498547,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,13,"pr_auc","binary",0.701424649484393,5,0.0343980356545143,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,13,"roc_auc","binary",0.806280108780109,5,0.015796476954627,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,13,"sensitivity","binary",0.58949494949495,5,0.0251220873643795,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,13,"specificity","binary",0.866666666666667,5,0.0270752718999268,"pre0_mod19_post0",476,1,0.0280135676119887
+"XGBoost (tuned)",NA,19,"accuracy","binary",0.763841130214581,5,0.0117879454395323,"pre0_mod20_post0",500,4,0.00941204967268067
+"XGBoost (tuned)",NA,19,"brier_class","binary",0.16974250193629,5,0.00758973475859585,"pre0_mod20_post0",500,4,0.00941204967268067
+"XGBoost (tuned)",NA,19,"pr_auc","binary",0.697821846338456,5,0.0349906334761896,"pre0_mod20_post0",500,4,0.00941204967268067
+"XGBoost (tuned)",NA,19,"roc_auc","binary",0.805835275835276,5,0.0177368610808485,"pre0_mod20_post0",500,4,0.00941204967268067
+"XGBoost (tuned)",NA,19,"sensitivity","binary",0.58949494949495,5,0.0251220873643795,"pre0_mod20_post0",500,4,0.00941204967268067
+"XGBoost (tuned)",NA,19,"specificity","binary",0.864102564102564,5,0.0282633431859597,"pre0_mod20_post0",500,4,0.00941204967268067

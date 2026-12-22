@@ -1,0 +1,19 @@
+% fancyvrb 5.0 suppose un noyau LaTeX plus récent que MiKTeX 25.12 :
+% ses macros de balisage PDF, inutiles ici, sont neutralisées.
+\makeatletter
+\def\FV@tag@vmode{}\def\FV@tag@para{}
+\def\FV@tag@listbegin{}\def\FV@tag@listend{}
+\def\FV@tag@linebegin{}\def\FV@tag@lineend{}
+\def\FV@tag@line#1{#1}\def\FV@tag@number#1{#1}
+\def\FV@tag@artifact#1{#1}\def\FV@tag@label#1{#1}
+\def\FV@tag@inlinebegin{}\def\FV@tag@inlineend{}
+\def\FV@tag@boxbegin{}\def\FV@tag@boxend{}\def\FV@tag@boxline#1{#1}
+\makeatother
+% Garde les figures près du texte qui les commente
+\usepackage{float}
+\floatplacement{figure}{H}
+\floatplacement{table}{H}
+% Code un peu plus petit, avec retour à la ligne
+\usepackage{fvextra}
+\fvset{fontsize=\small}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,fontsize=\small,commandchars=\\\{\}}

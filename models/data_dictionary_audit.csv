@@ -1,0 +1,10 @@
+"variable","classe","manquants","pct_manquants"
+"pregnant","numeric",0,0
+"glucose","numeric",5,0.7
+"pressure","numeric",35,4.6
+"triceps","numeric",251,32.7
+"insulin","numeric",405,52.7
+"mass","numeric",13,1.7
+"pedigree","numeric",0,0
+"age","numeric",0,0
+"diabetes","factor",0,0

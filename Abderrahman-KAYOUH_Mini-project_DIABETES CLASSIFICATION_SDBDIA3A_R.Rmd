@@ -1,0 +1,255 @@
+---
+title: "Mini project_DIABETES CLASSIFICATION_SDBDIA3A"
+author: "Abderrahman KAYOUH"
+date: "22/12/2026"
+output:
+  pdf_document:
+    latex_engine: xelatex
+    toc: true
+    number_sections: true
+    highlight: tango
+    includes:
+      in_header: preamble.tex
+geometry: margin=2.2cm
+lang: fr
+encoding: UTF-8
+params:
+  lien_shiny: ""
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE,
+                      fig.align = "center", fig.width = 6, fig.height = 3.6,
+                      out.width = "75%")
+# Le code affiché est celui de train_model.R : une seule source, exécutée ici.
+knitr::read_chunk(lines = readLines("train_model.R", encoding = "UTF-8"))
+fr <- function(x, d = 3) formatC(x, digits = d, format = "f", decimal.mark = ",")
+tab <- function(x, legende, d = 3) {
+  knitr::kable(x, digits = d, caption = legende, booktabs = TRUE,
+               format.args = list(decimal.mark = ","))
+}
+```
+
+**Filière :** Sciences des Données, Big Data et Intelligence Artificielle  
+**Cours :** Machine Learning with R, Pr. Abdellah TAHIRI
+
+```{r lien, echo=FALSE, results="asis"}
+if (nzchar(params$lien_shiny)) cat("**Application Shiny :** <", params$lien_shiny, ">\n", sep = "")
+```
+
+# Objectif
+
+Prédire la classe `diabetes` (`pos` / `neg`) à partir de huit variables, en comparant cinq algorithmes, puis rendre le modèle retenu utilisable dans une application Shiny. La démarche suit le guide du projet : exploration, prétraitement sans fuite de données, validation croisée, réglage, puis une seule évaluation sur un jeu de test mis de côté.
+
+Les données `mlbench::SynthDiabetes2` sont **entièrement synthétiques** : elles imitent la structure du jeu Pima, mais aucune ligne ne correspond à une personne réelle.
+
+# Chargement et contrôle des données
+
+```{r packages}
+```
+
+```{r load}
+```
+
+```{r inspect}
+dim(diabetes_df)
+str(diabetes_df)
+summary(diabetes_df)
+```
+
+Les dimensions attendues (768 observations, 9 variables) sont vérifiées. La fonction `check_and_prepare()` contrôle les colonnes et les étiquettes, et place `pos` comme premier niveau du facteur : `yardstick` calcule ainsi la sensibilité sur la classe positive.
+
+# Analyse exploratoire
+
+## Variable cible
+
+```{r plot-outcome}
+```
+
+Les classes sont modérément déséquilibrées. Un modèle qui répondrait toujours `neg` aurait déjà `r fr(100 * mean(diabetes_df$diabetes == "neg"), 1)` % d'exactitude : l'accuracy seule ne suffit donc pas, d'où le choix de la ROC-AUC comme critère de sélection.
+
+## Valeurs manquantes
+
+```{r audit}
+```
+
+```{r audit-table, echo=FALSE}
+tab(audit, "Audit des variables", 1)
+```
+
+```{r plot-missing}
+```
+
+`insulin` manque dans plus de la moitié des lignes et `triceps` dans environ un tiers. Supprimer les lignes incomplètes ferait perdre trop de données ; j'utilise donc une imputation par la médiane. Sa limite : pour `insulin`, la majorité des valeurs vues par le modèle est une même constante, ce qui affaiblit l'information portée par cette variable.
+
+## Prédicteurs selon la classe
+
+```{r descriptive}
+```
+
+```{r desc-table, echo=FALSE}
+tab(desc_by_class, "Statistiques descriptives par classe", 2)
+```
+
+```{r plot-predictors, fig.width=9, fig.height=5, out.width="100%"}
+```
+
+Le glucose sépare le mieux les deux classes : sa médiane est de `r with(diabetes_df, median(glucose[diabetes == "pos"], na.rm = TRUE))` chez les positifs contre `r with(diabetes_df, median(glucose[diabetes == "neg"], na.rm = TRUE))` chez les négatifs. L'âge, l'IMC et l'insuline sont aussi plus élevés en moyenne chez les positifs, mais les distributions se recouvrent largement. Aucune variable ne suffit seule.
+
+# Prétraitement et validation
+
+## Découpage 80 / 20 stratifié
+
+```{r split}
+```
+
+```{r split-table, echo=FALSE}
+tab(tibble(Jeu = c("Entraînement", "Test"),
+           Observations = c(nrow(train_df), nrow(test_df)),
+           `% pos` = 100 * c(mean(train_df$diabetes == "pos"), mean(test_df$diabetes == "pos"))),
+    "Découpage des données", 1)
+```
+
+La stratification conserve la même proportion de positifs dans les deux jeux.
+
+## Recette
+
+```{r recipe}
+```
+
+La recette est intégrée au *workflow*. Les médianes, moyennes et écarts-types sont donc réestimés dans chaque pli, uniquement sur sa partie apprentissage. Imputer avant le découpage aurait fait passer de l'information des données de validation vers l'entraînement.
+
+# Comparaison des modèles
+
+## Cinq algorithmes en validation croisée
+
+```{r models}
+```
+
+```{r baseline-cv}
+```
+
+```{r cv-table, echo=FALSE}
+cv_comparison |> select(-std_err) |>
+  pivot_wider(names_from = .metric, values_from = mean) |>
+  select(Modèle = modele, `ROC-AUC` = roc_auc, `PR-AUC` = pr_auc, Accuracy = accuracy,
+         Sensib. = sensitivity, Spécif. = specificity, Brier = brier_class) |>
+  arrange(desc(`ROC-AUC`)) |>
+  tab("Moyennes sur 5 plis, avant réglage")
+```
+
+L'arbre de décision seul est le plus faible. La régression logistique, pourtant la plus simple, fait mieux que le SVM et que XGBoost avec les paramètres de départ : sur un petit jeu de données, la complexité ne garantit pas un meilleur résultat.
+
+## Réglage de Random Forest et XGBoost
+
+```{r tuning}
+```
+
+```{r best-table, echo=FALSE}
+bind_rows(
+  best_rf  |> select(-.config) |> mutate(Modèle = "Random Forest", .before = 1),
+  best_xgb |> select(-.config) |> mutate(Modèle = "XGBoost", .before = 1)
+) |>
+  mutate(across(-Modèle, \(x) ifelse(is.na(x), "-", format(round(x, 4), decimal.mark = ",", drop0trailing = TRUE, trim = TRUE)))) |>
+  tab("Hyperparamètres retenus")
+```
+
+XGBoost est celui qui gagne le plus au réglage. Pour Random Forest, `min_n` atteint la borne haute de la grille (40) : des nœuds plus gros, donc un modèle plus régularisé, conviennent mieux ici. Une grille étendue au-delà de 40 serait une piste à tester.
+
+## Classement et choix
+
+```{r ranking}
+```
+
+```{r ranking-table, echo=FALSE}
+ranking |> rename(Rang = rang, Modèle = modele, `ROC-AUC (CV)` = roc_auc_cv, `Erreur std` = erreur_std) |>
+  tab("Classement des candidats", 4)
+```
+
+Le modèle retenu est **`r best_name`**, avec une ROC-AUC moyenne de `r fr(ranking$roc_auc_cv[1])`. L'écart avec les suivants reste du même ordre que l'erreur standard : il arrive premier, mais son avantage n'est pas décisif. La régression logistique resterait une alternative défendable si l'interprétabilité était prioritaire.
+
+# Évaluation finale sur le jeu de test
+
+```{r final-fit}
+```
+
+```{r test-eval}
+```
+
+```{r test-table, echo=FALSE}
+test_metrics |>
+  mutate(metrique = c("ROC-AUC", "PR-AUC", "Accuracy", "Sensibilité (rappel)",
+                      "Spécificité", "Précision", "F1", "Score de Brier")) |>
+  rename(Métrique = metrique, Valeur = valeur) |>
+  tab("Performances sur le test, seuil 0,50")
+tab(pivot_wider(conf_mat_df, names_from = verite, values_from = Freq, names_prefix = "Réel ") |>
+      rename(Prédiction = prediction), "Matrice de confusion")
+```
+
+```{r plot-roc, fig.width=4.5, fig.height=4.5, out.width="55%"}
+```
+
+```{r extract, include=FALSE}
+m <- setNames(test_metrics$valeur, test_metrics$metrique)
+cm <- function(p, v) conf_mat_df$Freq[conf_mat_df$prediction == p & conf_mat_df$verite == v]
+```
+
+- La ROC-AUC de test (`r fr(m["roc_auc"])`) est proche de celle de la validation croisée (`r fr(ranking$roc_auc_cv[1])`) : pas de signe net de surapprentissage. Avec `r nrow(test_df)` observations, l'intervalle de confiance à 95 % reste large : [`r fr(auc_ci[1])` ; `r fr(auc_ci[3])`].
+- Au seuil 0,50, le modèle est prudent. Il reconnaît bien les négatifs (spécificité `r fr(m["specificity"])`), mais ne détecte que `r cm("pos", "pos")` positifs sur `r cm("pos", "pos") + cm("neg", "pos")` (sensibilité `r fr(m["sensitivity"])`). C'est sa principale faiblesse.
+
+# Analyse complémentaire
+
+## Effet du seuil
+
+La sensibilité dépend du seuil. Je l'étudie sur les prédictions hors-pli de l'entraînement, car choisir un seuil sur le jeu de test biaiserait l'évaluation.
+
+```{r threshold}
+```
+
+```{r threshold-table, echo=FALSE}
+threshold_table |> rename(Seuil = seuil, Accuracy = accuracy, Sensibilité = sensitivity,
+                          Spécificité = specificity, Précision = precision, F1 = f1) |>
+  tab("Métriques hors-pli selon le seuil")
+```
+
+Passer de 0,50 à 0,40 augmente nettement la sensibilité (`r fr(threshold_table$sensitivity[4])` à `r fr(threshold_table$sensitivity[3])`) pour une perte limitée d'accuracy. L'application permet de faire varier ce seuil. Il reste illustratif et n'est pas un seuil clinique.
+
+## Importance des variables
+
+```{r importance}
+```
+
+Le glucose domine largement, ce qui confirme l'analyse exploratoire. `insulin` pèse peu, ce qui est cohérent avec son taux élevé de valeurs manquantes. Cette importance décrit ce que le modèle utilise, pas une relation causale.
+
+# Application Shiny
+
+`app.R` charge le *workflow* sauvegardé et propose trois onglets :
+
+- **Prédiction** : saisie des huit variables, réglage du seuil, probabilité et classe prédite. Un champ laissé vide est imputé par la recette, comme à l'entraînement ;
+- **Évaluation** : métriques de test, matrice de confusion recalculée selon le seuil, courbe ROC et prédictions ;
+- **Modèle et données** : modèle retenu, classement, provenance des données et limites.
+
+```{r save}
+```
+
+# Limites et conclusion
+
+- Les données sont synthétiques : ces performances ne disent rien d'une population réelle. Aucune validation externe ni étude d'équité n'a été faite.
+- Le jeu de test est petit et les écarts entre les meilleurs modèles sont faibles.
+- L'application est une démonstration pédagogique. **Elle ne doit pas servir à diagnostiquer, dépister ou traiter qui que ce soit.**
+
+Le projet aboutit à un pipeline reproductible, de l'audit des données au déploiement. Le modèle `r best_name` ordonne bien les observations selon leur probabilité (AUC de test `r fr(m["roc_auc"])`), mais son usage dépend fortement du seuil choisi. Pour aller plus loin : une imputation plus riche pour `insulin`, une grille Random Forest élargie et une validation croisée répétée.
+
+# Reproductibilité {-}
+
+Graine aléatoire : `r SEED`. `r R.version.string`. Le détail complet est dans `models/sessionInfo.txt`.
+
+```{r versions, echo=FALSE}
+pk <- c("mlbench", "tidymodels", "parsnip", "recipes", "tune", "yardstick", "ranger", "xgboost", "kernlab", "rpart", "shiny")
+tab(tibble(Package = pk, Version = sapply(pk, function(p) as.character(packageVersion(p)))), "Versions des packages")
+```
+
+# Annexe : fonctions utilitaires (`R/helpers.R`) {-}
+
+```{r annexe, code=readLines("R/helpers.R", encoding = "UTF-8"), eval=FALSE}
+```

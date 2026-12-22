@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+.Renviron
+Rplots.pdf
+*.log
+*.tex
+!preamble.tex
+*_files/
+Diabetes_R_Shiny_Project_Guide.pdf
